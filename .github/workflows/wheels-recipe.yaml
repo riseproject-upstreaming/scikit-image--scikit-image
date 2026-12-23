@@ -77,6 +77,10 @@ jobs:
             libc: musllinux
           - os: ubuntu-24.04-riscv
             python: cp315t
+        include:
+          - os: ubuntu-24.04-riscv
+            libc: manylinux
+            python: cp314t
 
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
